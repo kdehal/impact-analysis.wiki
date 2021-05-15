@@ -15,7 +15,8 @@ WindchillPassword=very$random#password)SYR3Die46fcMUmJt!Lv95UyWxaEPCeSz&Ao*r$!@6
 2.update **docker-compose-swarm.yml**  
 you'll need to update the mongo username and password  
 for example:  
-```  mongo:
+```
+mongo:
       image: mongo
       ports:
         - "27017:27017"
