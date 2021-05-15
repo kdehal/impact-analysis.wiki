@@ -10,11 +10,13 @@ Supported OS: Ubuntu
 `cd impact-analysis
 chmod +x install.sh`
 
-4. Run the installer with the IP Address or Hostname of your server  
+4. (TODO) how to get the IP address or hostname
+
+5. Run the installer with the IP Address or Hostname of your server  
 `./install.sh 555.55.55.5555`
 or
 `./install.sh impact.affinityplm.com`
 
-5. After a few minutes test if the installation was successful, go to:  
-frontend service: http://555.55.55.5555:3000  
-backend service: http://555.55.55.5555:8000  
+6. After a few minutes test if the installation was successful, go to:  
+frontend service: http://555.55.55.5555:3000  (TODO add picture)  
+backend service: http://555.55.55.5555:8000  (TODO add picture)  
