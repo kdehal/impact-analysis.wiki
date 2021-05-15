@@ -11,6 +11,10 @@ Supported OS: Ubuntu
 chmod +x install.sh`
 
 4. Run the installer with the IP Address or Hostname of your server  
-`./install.sh 555.555.55.5555`
+`./install.sh 555.55.55.5555`
 or
 `./install.sh impact.affinityplm.com`
+
+5. After a few minutes test if the installation was successful, go to:
+frontend service: http://555.55.55.5555:3000
+backend service: http://555.55.55.5555:8000
