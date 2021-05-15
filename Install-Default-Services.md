@@ -15,6 +15,6 @@ chmod +x install.sh`
 or
 `./install.sh impact.affinityplm.com`
 
-5. After a few minutes test if the installation was successful, go to:
-frontend service: http://555.55.55.5555:3000
-backend service: http://555.55.55.5555:8000
+5. After a few minutes test if the installation was successful, go to:  
+frontend service: http://555.55.55.5555:3000  
+backend service: http://555.55.55.5555:8000  
