@@ -1,6 +1,6 @@
 Once you've verified the default services are working, you can configure them for your environment
 
-1. update credentials.txt  
+1. update **credentials.txt  **
 this file contains the username and password used to connect to the mongo database, and the username and password used to connect to the Windchill server.  
 For the Mongo username and password, I recommend you change the default values, and create a new username and password.  
 For the Windchill username and password, you'll need to use an existing account that has read access to most wtparts and wtdocuments.  
@@ -10,7 +10,7 @@ for example:
 `WindchillUsername=impact_admin`  
 `WindchillPassword=very$random#password)SYR3Die46fcMUmJt!Lv95UyWxaEPCeSz&Ao*r$!@6NDk`  
 
-2.update docker-compose-swarm.yml  
+2.update **docker-compose-swarm.yml**  
 you'll need to update the mongo username and password  
 for example:  
 `  mongo:
