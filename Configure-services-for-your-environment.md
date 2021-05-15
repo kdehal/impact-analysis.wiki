@@ -1,6 +1,6 @@
 Once you've verified the default services are working, you can configure them for your environment
 
-1. update **credentials.txt  **
+1. update **credentials.txt**  
 this file contains the username and password used to connect to the mongo database, and the username and password used to connect to the Windchill server.  
 For the Mongo username and password, I recommend you change the default values, and create a new username and password.  
 For the Windchill username and password, you'll need to use an existing account that has read access to most wtparts and wtdocuments.  
@@ -25,14 +25,15 @@ mongo:
         MONGO_INITDB_ROOT_PASSWORD: "super!random*password&@Qb&SWCgeeTL7EX5zAvtx5%Kks89LcjzyKqX4dd*f7Es"
 ```
 
-3. update configurations/systemConfig.json  
+3. update **configurations/systemConfig.json**  
 In this file, you'll need to update the Windchill serverAddress, replace the existing URL with the URL for your server.  
 Second, you'll need to provide the default View for your wtparts, for a fresh Windchill Installation, it is 'Design' but you might have changed it.  
 for example:  
-`"windchill":{
+```"windchill":{
         "serverAddress":"http://windchill.mycompany.com/Windchill",
         "PartView":"Engineering"
-    }`  
+    }
+```
 
 	
 
