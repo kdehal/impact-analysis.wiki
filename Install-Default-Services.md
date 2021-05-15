@@ -1,0 +1,16 @@
+1. Get a server, it could be a physical machine, or a virtual machine.
+_I have been testing with aws EC2 instances_
+
+Supported OS: Ubuntu
+
+2. Download installation and configuration files:
+`git clone https://github.com/kdehal/impact-analysis.git`
+
+3. Allow the script to execute
+`cd impact-analysis
+chmod +x install.sh`
+
+4. Run the installer with the IP Address or Hostname of your server
+`./install.sh 555.555.55.5555`
+or
+`./install.sh impact.affinityplm.com`
