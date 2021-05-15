@@ -5,22 +5,24 @@ this file contains the username and password used to connect to the mongo databa
 For the Mongo username and password, I recommend you change the default values, and create a new username and password.  
 For the Windchill username and password, you'll need to use an existing account that has read access to most wtparts and wtdocuments.  
 for example:  
-`MongoUsername=mongo_admin`  
-`MongoPassword=super!random*password&@Qb&SWCgeeTL7EX5zAvtx5%Kks89LcjzyKqX4dd*f7Es`  
-`WindchillUsername=impact_admin`  
-`WindchillPassword=very$random#password)SYR3Die46fcMUmJt!Lv95UyWxaEPCeSz&Ao*r$!@6NDk`  
+```
+MongoUsername=mongo_admin
+MongoPassword=super!random*password&@Qb&SWCgeeTL7EX5zAvtx5%Kks89LcjzyKqX4dd*f7Es
+WindchillUsername=impact_admin
+WindchillPassword=very$random#password)SYR3Die46fcMUmJt!Lv95UyWxaEPCeSz&Ao*r$!@6NDk
+```
 
 2.update **docker-compose-swarm.yml**  
 you'll need to update the mongo username and password  
 for example:  
-`  mongo:
+```  mongo:
       image: mongo
       ports:
         - "27017:27017"
       environment:
         MONGO_INITDB_ROOT_USERNAME: "mongo_admin"
         MONGO_INITDB_ROOT_PASSWORD: "super!random*password&@Qb&SWCgeeTL7EX5zAvtx5%Kks89LcjzyKqX4dd*f7Es"
-`
+```
 
 3. update configurations/systemConfig.json  
 In this file, you'll need to update the Windchill serverAddress, replace the existing URL with the URL for your server.  
