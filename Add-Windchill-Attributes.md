@@ -1,6 +1,6 @@
 The next steps walk through the changes you can to make to Windchill's wtparts and wtdocuments to help users find the related impact analysis.  
 
-1. Pre-Configured Impact Analysis URL (optional)
+1. Pre-Configured Impact Analysis URL (optional)  
 On WTParts, create a new calculated attribute with the following syntax:  
 
 On WTDocuments, create a new calculated attribute with the following syntax:  
