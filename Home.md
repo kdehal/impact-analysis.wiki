@@ -3,5 +3,6 @@ Welcome to the impact-analysis wiki!
 [Install Default Services](https://github.com/kdehal/impact-analysis/wiki/Install-Default-Services)  
 [Configure services for your environment](https://github.com/kdehal/impact-analysis/wiki/Configure-services-for-your-environment)  
 [Restart Services](https://github.com/kdehal/impact-analysis/wiki/Restart-Docker-Services)  
-[Add Attributes to windchill objects](https://github.com/kdehal/impact-analysis/wiki/Install-Default-Services)  
+[Add Attributes to windchill objects](https://github.com/kdehal/impact-analysis/wiki/Add-Windchill-Attributes)  
 [Add workflow to Windchill to automatically update Impact Analysis records](https://github.com/kdehal/impact-analysis/wiki/Add-workflow-to-Windchill-to-automatically-update-Impact-Analysis-records)  
+Advanced techniques for the Impact Templates
