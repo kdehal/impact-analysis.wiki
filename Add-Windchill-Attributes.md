@@ -5,8 +5,8 @@ On WTParts, create a new calculated attribute with the following syntax:
 On WTDocuments, create a new calculated attribute with the following syntax:  
 
 2. Create the Impact Template attribute (required)  
-Create a reuseable string attribute called ImpactTemplate.
-Create an enumeration called ImpactTemplate, add "ManufacturingObjects"  
+Create a reuseable string attribute called ImpactTemplate.  
+Create an enumeration called ImpactTemplate, add "ManufacturingObjects" and "EngineeringDesign".  
 On WTParts, create a new reuseable attribute called ImpactTemplate, and add the ImpactTemplate enumeration
 On WTDocuments, create a new reuseable attribute called ImpactTemplate, and add the ImpactTemplate enumeration
 
