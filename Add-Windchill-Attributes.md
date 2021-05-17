@@ -3,6 +3,7 @@ The next steps walk through the changes you can to make to Windchill's wtparts a
 1. Pre-Configured Impact Analysis URL (optional)  
 On WTParts, create a new calculated attribute with the following syntax:  
 On WTDocuments, create a new calculated attribute with the following syntax:  
+![](https://www.affinityplm.com/wp-content/uploads/2021/01/cluster.png)
 
 2. Create the Impact Template attribute (required)  
 Create a reuseable string attribute called ImpactTemplate.  
