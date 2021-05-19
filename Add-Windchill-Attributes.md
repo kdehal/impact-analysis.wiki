@@ -13,14 +13,14 @@ On WTDocuments, create a new calculated attribute with the following syntax:
 2. Create the Impact Template attribute (required)  
 Create a reuseable string attribute called ImpactTemplate.  
 Create an enumeration called ImpactTemplate, add "ManufacturingObjects" and "EngineeringDesign".  
-On WTParts, create a new reuseable attribute called ImpactTemplate, and add the ImpactTemplate enumeration
-On WTDocuments, create a new reuseable attribute called ImpactTemplate, and add the ImpactTemplate enumeration
+On WTParts, create a new global attribute called ImpactTemplate, and add the ImpactTemplate enumeration
+On WTDocuments, create a new global attribute called ImpactTemplate, and add the ImpactTemplate enumeration
 
 3.  Create the Required Part BOMs, Required Parts, and Required Documents attributes.(required)  
 Create a reuseable attribute called RequiredPartBOMs.  
 Create a reuseable attribute called RequiredParts.  
 Create a reuseable attribute called RequiredDocuments.  
-On WTParts create new reuseable attributes called RequiredPartBOMs, RequiredParts, RequiredDocuments, and disable the Single value criteria.
-On WTDocuments create new reuseable attributes called RequiredPartBOMs, RequiredParts, RequiredDocuments, and disable the Single value criteria.
+On WTParts create new global attributes called RequiredPartBOMs, RequiredParts, RequiredDocuments, and disable the Single value criteria.
+On WTDocuments create new global attributes called RequiredPartBOMs, RequiredParts, RequiredDocuments, and disable the Single value criteria.
 
 
