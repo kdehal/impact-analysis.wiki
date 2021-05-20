@@ -9,7 +9,7 @@ Welcome to the impact-analysis wiki!
 Advanced techniques for the Impact Templates
 
 #How to Use  
-[Use the API Documentation](https://github.com/kdehal/impact-analysis/wiki/Use-the-API-Documentation)
+[Use the API Documentation](https://github.com/kdehal/impact-analysis/wiki/Use-the-API-Documentation)  
 [Test the Database Connection](https://github.com/kdehal/impact-analysis/wiki/Use-the-API-Documentation)  
 [Test the Windchill Connection](https://github.com/kdehal/impact-analysis/wiki/Use-the-API-Documentation)  
 [Build an Impact Record](https://github.com/kdehal/impact-analysis/wiki/Build-and-view-an-Impact-Record)  
