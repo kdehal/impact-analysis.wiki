@@ -11,6 +11,10 @@ MongoPassword=super!random*password&@Qb&SWCgeeTL7EX5zAvtx5%Kks89LcjzyKqX4dd*f7Es
 WindchillUsername=impact_admin
 WindchillPassword=very$random#password)SYR3Die46fcMUmJt!Lv95UyWxaEPCeSz&Ao*r$!@6NDk
 ```
+once credentials.txt has been updated, you'll need to save it again as a docker secret:
+```
+sudo docker secret create credentials credentials.txt
+```
 
 2.update **docker-compose-swarm.yml**  
 you'll need to update the mongo username and password  
