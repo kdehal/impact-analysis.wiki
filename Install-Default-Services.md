@@ -7,8 +7,10 @@ Supported OS: Ubuntu
 `git clone https://github.com/kdehal/impact-analysis.git`
 
 3. Allow the script to execute  
-```cd impact-analysis 
-chmod +x install.sh```
+```
+cd impact-analysis
+chmod +x install.sh
+```
 
 4. (TODO) how to get the IP address or hostname
 
