@@ -12,7 +12,9 @@ cd impact-analysis
 chmod +x install.sh
 ```
 
-4. (TODO) how to get the IP address or hostname
+4. (TODO) update the credentials.txt file  
+update the systemConfig.json with the windchill server address  
+get the IP address or hostname of the current computer  
 
 5. Run the installer with the IP Address or Hostname of your server  
 `./install.sh 555.55.55.5555`
