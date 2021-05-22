@@ -3,7 +3,7 @@ Welcome to the impact-analysis wiki!
 #Installation  
 [Install Default Services](https://github.com/kdehal/impact-analysis/wiki/Install-Default-Services)  
 [Configure services for your environment](https://github.com/kdehal/impact-analysis/wiki/Configure-services-for-your-environment)  
-[Restart Services](https://github.com/kdehal/impact-analysis/wiki/Restart-Docker-Services) 
+
 Initial Configuration of WTParts for Impact-analysis  
 
 
@@ -18,3 +18,6 @@ Advanced techniques for the Impact Templates
 [Test the Windchill Connection](https://github.com/kdehal/impact-analysis/wiki/Use-the-API-Documentation)  
 [Build an Impact Record](https://github.com/kdehal/impact-analysis/wiki/Build-and-view-an-Impact-Record)  
 [View an Impact Record](https://github.com/kdehal/impact-analysis/wiki/Build-and-view-an-Impact-Record)  
+
+
+[Restart Services](https://github.com/kdehal/impact-analysis/wiki/Restart-Docker-Services) 
