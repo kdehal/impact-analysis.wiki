@@ -24,7 +24,8 @@ update **configurations/systemConfig.json**
 In this file, you'll need to update the Windchill serverAddress, replace the existing URL with the URL for your server.  
 Second, you'll need to provide the default View for your wtparts, for a fresh Windchill Installation, it is 'Design' but you might have changed it.  
 for example:  
-```"windchill":{
+```
+"windchill":{  
         "serverAddress":"http://windchill.mycompany.com/Windchill",
         "PartView":"Engineering"
     }
