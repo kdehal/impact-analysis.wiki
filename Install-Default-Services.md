@@ -26,7 +26,7 @@ Second, you'll need to provide the default View for your wtparts, for a fresh Wi
 for example:  
 ```
 "windchill":{  
-        "serverAddress":"http://windchill.mycompany.com/Windchill",
+        "serverAddress":"http://plm.mycompany.com/Windchill",
         "PartView":"Engineering"
     }
 ```  
