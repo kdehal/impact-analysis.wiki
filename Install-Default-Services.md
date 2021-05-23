@@ -3,9 +3,9 @@
 1. Get a server, it could be a physical machine, or a virtual machine.
 _I have been testing with aws EC2 instances_
 
-1a. configure the hostname of the server:  
+1a. configure the hostname of the server:(for the rest of the guide, I'll be using impact.affinityplm.com)  
 ```
-sudo hostnamectl set-hostname newNameHere
+sudo hostnamectl set-hostname impact.affinityplm.com
 ```
   
 2. Download installation and configuration files:  
