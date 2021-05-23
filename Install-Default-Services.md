@@ -17,10 +17,21 @@ cd impact-analysis
 chmod +x install.sh
 ```
 
-4. update the database-credentials.txt file with username and password you want to use with your MongoDatabase  
-update the windchill-credentials.txt file with the username and password of the account you want to use to connect to the Windchill Application.    
-  
-update **configurations/systemConfig.json**  
+4. update the **database-credentials.txt** file with username and password you want to use with your MongoDatabase  
+the format will be the following:  
+```
+username=MongoUsername  
+password=MongoPassword  
+```
+
+5. update the **windchill-credentials.txt** file with the username and password of the account you want to use to connect to the Windchill Application.    
+the format will be the following:  
+```
+username=MongoUsername  
+password=MongoPassword  
+```
+
+6. update **configurations/systemConfig.json**  
 In this file, you'll need to update the Windchill serverAddress, replace the existing URL with the URL for your server.  
 Second, you'll need to provide the default View for your wtparts, for a fresh Windchill Installation, it is 'Design' but you might have changed it.  
 for example:  
