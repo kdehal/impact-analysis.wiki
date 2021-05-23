@@ -19,7 +19,7 @@ chmod +x install.sh
 
 4. update the database-credentials.txt file with username and password you want to use with your MongoDatabase  
 update the windchill-credentials.txt file with the username and password of the account you want to use to connect to the Windchill Application.    
-update the systemConfig.json with the windchill server address  
+update the systemConfig.json with the windchill server address, and the default view for WTParts.    
 
 5. Run the installer  
 ```
