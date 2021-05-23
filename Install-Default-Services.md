@@ -17,14 +17,15 @@ cd impact-analysis
 chmod +x install.sh
 ```
 
-4. (TODO) update the credentials.txt file with windchill account and database account  
+4. update the database-credentials.txt file with username and password you want to use with your MongoDatabase  
+update the windchill-credentials.txt file with the username and password of the account you want to use to connect to the Windchill Application.    
 update the systemConfig.json with the windchill server address  
 
-5. Run the installer with the IP Address or Hostname of your server  
-`./install.sh 555.55.55.5555`
-or
-`./install.sh impact.affinityplm.com`
+5. Run the installer  
+```
+./install.sh
+```
 
 6. After a few minutes test if the installation was successful, go to:  
-frontend service: http://555.55.55.5555:3000  (TODO add picture)  
-backend service: http://555.55.55.5555:8000  (TODO add picture)  
+frontend service: http://impact.affinityplm.com:3000  (TODO add picture)  
+backend service: http://impact.affinityplm.com:8000  (TODO add picture)  
