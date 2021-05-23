@@ -14,5 +14,5 @@ On WTParts, create a new calculated attribute with the following syntax:
 3. Enable manually pushing Impact Records
 On WTParts, create a new calculated attribute with the following syntax:  
 ```
-"http://impact.affinityplm.com/Windchill/extractImpactInfo/PART/"+number+"/"+revision
+"http://impact.affinityplm.com:8000/Windchill/extractImpactInfo/PART/"+number+"/"+revision
 ``` 
