@@ -27,8 +27,8 @@ password=MongoPassword
 5. update the **windchill-credentials.txt** file with the username and password of the account you want to use to connect to the Windchill Application.    
 the format will be the following:  
 ```
-username=MongoUsername  
-password=MongoPassword  
+username=WindchillUsername  
+password=WindchillPassword  
 ```
 
 6. update **configurations/systemConfig.json**  
