@@ -48,5 +48,5 @@ for example:
 ```
 
 6. After a few minutes test if the installation was successful, go to:  
-frontend service: http://impact.affinityplm.com:3000  (TODO add picture)  
-backend service: http://impact.affinityplm.com:8000  (TODO add picture)  
+frontend service: http://impact.affinityplm.com:3000  ![](https://www.affinityplm.com/wp-content/uploads/2021/05/impactFrontEnd.png)  
+backend service: http://impact.affinityplm.com:8000  ![](https://www.affinityplm.com/wp-content/uploads/2021/05/impactBackend.png)
