@@ -5,7 +5,7 @@ Welcome to the impact-analysis wiki!
 [Configure services for your environment](https://github.com/kdehal/impact-analysis/wiki/Configure-services-for-your-environment)  
 
 Initial Configuration of WTParts for Impact-analysis  
-[Add Attributes to windchill objects](https://github.com/kdehal/impact-analysis/wiki/Add-Windchill-Attributes)  
+[Add Attributes to windchill objects](https://github.com/kdehal/impact-analysis/wiki/Add-Windchill-Attributes-for-WTParts)  
 
 
 Configure Windchill to automatically generate Impact Records on release  
