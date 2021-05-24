@@ -13,8 +13,8 @@ On WTParts, create a new global attribute called ImpactTemplate, use the ImpactT
 ![](https://www.affinityplm.com/wp-content/uploads/2021/05/WTPart_Attribute.png)
 
 4. Add calculated attributes:  
-Name: Impact Analysis URL 
-Value:
+Name: Impact Analysis URL  
+Value:  
 ```
 "http://impact.affinityplm.com:3000/?direction=downstreamimpact&objectType=PART&number="+number+"&revision="+revision
 ```  
