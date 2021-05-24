@@ -1,18 +1,16 @@
 Welcome to the impact-analysis wiki!
 
-#Installation:  
+# Initial Installation:  
 [Install Default Services](https://github.com/kdehal/impact-analysis/wiki/Install-Default-Services)  
 [Configure services for your environment](https://github.com/kdehal/impact-analysis/wiki/Configure-services-for-your-environment)  
 
 Initial Configuration of WTParts for Impact-analysis  
 [Add Attributes to windchill objects](https://github.com/kdehal/impact-analysis/wiki/Add-Windchill-Attributes-for-WTParts)  
 
-
+# Advanced Installation
 Configure Windchill to automatically generate Impact Records on release  
 [Add workflow to Windchill to automatically update Impact Analysis records](https://github.com/kdehal/impact-analysis/wiki/Add-workflow-to-Windchill-to-automatically-update-Impact-Analysis-records)  
 
-
-Advanced techniques for the Impact Templates:  
 Configure WTDocuments for Impact-Analysis
 
 
