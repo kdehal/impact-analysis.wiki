@@ -9,10 +9,12 @@ Create a reuseable string attribute called ImpactTemplate.
 ![](https://www.affinityplm.com/wp-content/uploads/2021/05/Reuseable_Attribute.png)
 
 3. Update the WTPart object:  
-On WTParts, create a new global attribute called ImpactTemplate, use the ImpactTemplate reusable attribute, and add the ImpactTemplate enumeration.   
+On WTParts, create a new global attribute called ImpactTemplate, use the ImpactTemplate reusable attribute, and add the ImpactTemplate enumeration.  
+Add to the Create, Edit, and More Information layouts.   
 ![](https://www.affinityplm.com/wp-content/uploads/2021/05/WTPart_Attribute.png)
 
 4. Add calculated attributes:  
+Set these to only be visible in the More Information layout.
 Name: Impact Analysis URL  
 Value:  
 ```
