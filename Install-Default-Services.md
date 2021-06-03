@@ -43,7 +43,7 @@ for example:
 ```  
 5. Run the installer  
 ```
-./install.sh <IP ADDRESS OF SERVER>
+./install.sh
 ```
 
 6. After a few minutes test if the installation was successful, go to:  
