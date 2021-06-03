@@ -1,6 +1,13 @@
 # 1. manual method  
 
 # 2. calculated attribute  
+Set this to only be visible in the More Information layout.  
+Name: Generate Impact Record  
+Value:   
+```
+"http://impact.affinityplm.com:8000/Windchill/extractImpactInfo/PART/"+number+"/"+revision
+``` 
+![](https://www.affinityplm.com/wp-content/uploads/2021/05/Calculated_Attribute.png)
 
 # 3. lifecycle based workflow 
 Add the following wtproprties:  
