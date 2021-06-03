@@ -1,4 +1,7 @@
 # 1. manual method  
+```
+http://impact.affinityplm.com:8000/Windchill/extractImpactInfo/PART/<part number>/<part revision>
+```
 
 # 2. calculated attribute  
 Set this to only be visible in the More Information layout.  
