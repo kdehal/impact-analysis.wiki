@@ -9,7 +9,9 @@ sudo hostnamectl set-hostname impact.affinityplm.com
 ```
   
 2. Download installation and configuration files:  
-`git clone https://github.com/kdehal/impact-analysis.git`
+```
+git clone https://github.com/kdehal/impact-analysis.git
+```
 
 3. Allow the script to execute  
 ```
