@@ -41,10 +41,9 @@ for example:
         "PartView":"Engineering"
     }
 ```  
-
 5. Run the installer  
 ```
-./install.sh
+./install.sh <IP ADDRESS OF SERVER>
 ```
 
 6. After a few minutes test if the installation was successful, go to:  
