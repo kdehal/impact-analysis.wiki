@@ -4,7 +4,7 @@ impact.server = web address of the backend server ie. http://192.168.1.14:8000
 from a windchill shell, run the following commands:  
 ```
 xconfmanager -s impact.release.states=RELEASED,OBSOLETE -t codebase/wt.properties -p
-xconfmanager -s impact.server=http://192.168.1.14:8000 -t codebase/wt.properties -p
+xconfmanager -s impact.server=https://192.168.1.14:8443 -t codebase/wt.properties -p
 ```
 
 Import the following workflow  
