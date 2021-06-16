@@ -1,6 +1,6 @@
 Add the following wtproprties:  
 impact.release.states = comma separated list of release states ie. RELEASED,OBSOLETE  
-impact.server = web address of the backend server ie. http://192.168.1.14:8000  
+impact.server = web address of the backend server ie. http://192.168.1.14:8443  
 from a windchill shell, run the following commands:  
 ```
 xconfmanager -s impact.release.states=RELEASED,OBSOLETE -t codebase/wt.properties -p
